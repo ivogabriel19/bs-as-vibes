@@ -1,0 +1,31 @@
+{
+  "name": "bs-as-vibes",
+  "displayName": "Buenos Aires Vibes",
+  "description": "A collection of VS Code themes inspired by Buenos Aires, a city shaped by diverse cultures, architecture and styles.",
+  "icon": "buenos-aires-poster.png",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.120.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Caramel Macchiato",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Caramel_Macchiato-color-theme.json"
+      },
+      {
+        "label": "Iced Caramel Macchiato",
+        "uiTheme": "vs",
+        "path": "./themes/Iced_Caramel_Macchiato-color-theme.json"
+      }
+    ]
+  },
+  "galleryBanner": {
+    "color": "#4A3B2E",
+    "theme": "dark"
+  }
+}
